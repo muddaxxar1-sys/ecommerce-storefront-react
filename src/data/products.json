@@ -1,0 +1,380 @@
+[
+  {
+    "id": "brass-pendants",
+    "slug": "brass-pendants",
+    "name": "Brass Dome Pendants",
+    "category": "Lighting",
+    "price": 560,
+    "compareAt": 640,
+    "featured": true,
+    "badge": "New",
+    "description": "Five brushed-brass domes on black cords, hung at different heights. The photograph is the set of five. A set of three is the smaller option.",
+    "details": [
+      "Each shade is a spun-metal dome",
+      "Cords are black fabric",
+      "Canopies are included",
+      "Warm light, open at the bottom"
+    ],
+    "materials": "Brushed brass shades, fabric-covered cord.",
+    "optionName": "Set",
+    "images": [
+      "https://images.unsplash.com/photo-1540932239986-30128078f3c5?auto=format&fit=crop&w=1400&q=80"
+    ],
+    "variants": [
+      { "id": "five", "name": "Set of five", "inStock": true },
+      { "id": "three", "name": "Set of three", "priceDelta": -180, "inStock": true }
+    ]
+  },
+  {
+    "id": "tufted-chair",
+    "slug": "tufted-chair",
+    "name": "Tufted Lounge Chair",
+    "category": "Seating",
+    "price": 780,
+    "featured": true,
+    "badge": "Atelier",
+    "description": "A low ivory chair with a button-tufted back and turned legs. It is the chair in the photograph: pale upholstery, no stain on the wood.",
+    "details": [
+      "Button tufting across the back",
+      "Turned front legs",
+      "Seat is wide enough for one person sitting sideways",
+      "Shown in ivory"
+    ],
+    "materials": "Upholstered frame, painted turned legs.",
+    "optionName": "Upholstery",
+    "images": [
+      "https://images.unsplash.com/photo-1567538096630-e0c55bd6374c?auto=format&fit=crop&w=1400&q=80"
+    ],
+    "variants": [
+      { "id": "ivory", "name": "Ivory", "swatch": "#F3EDE4", "inStock": true },
+      { "id": "blush", "name": "Blush", "swatch": "#E7C8BE", "inStock": false }
+    ]
+  },
+  {
+    "id": "velvet-sofa",
+    "slug": "velvet-sofa",
+    "name": "Velvet Sofa",
+    "category": "Seating",
+    "price": 1280,
+    "featured": true,
+    "description": "A two-seat sofa in deep green velvet, with loose back cushions and tapered wood legs. Shown in forest.",
+    "details": [
+      "Two seat cushions, two back cushions",
+      "Bolster pillows at the arms",
+      "Tapered wood legs",
+      "Shown in forest velvet"
+    ],
+    "materials": "Cotton velvet upholstery, solid wood legs.",
+    "optionName": "Velvet",
+    "images": [
+      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+    ],
+    "variants": [
+      { "id": "forest", "name": "Forest", "swatch": "#1F6B5A", "inStock": true },
+      { "id": "ink", "name": "Ink", "swatch": "#243038", "inStock": false }
+    ]
+  },
+  {
+    "id": "heavyweight-tee",
+    "slug": "heavyweight-tee",
+    "name": "Heavyweight Tee",
+    "category": "Apparel",
+    "price": 58,
+    "featured": true,
+    "description": "A plain crew-neck tee in heavy cotton. The first photograph is ivory, on the body. The second is the same cut in sage, on wooden hangers.",
+    "details": [
+      "Crew neck, short sleeve",
+      "Relaxed through the body",
+      "Pre-shrunk",
+      "Wash cold and hang dry"
+    ],
+    "materials": "Heavy cotton jersey.",
+    "optionName": "Color",
+    "images": [
+      "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?auto=format&fit=crop&w=1400&q=80"
+    ],
+    "variants": [
+      { "id": "ivory", "name": "Ivory", "swatch": "#F4F1EA", "inStock": true },
+      { "id": "sage", "name": "Sage", "swatch": "#7E8E86", "inStock": true }
+    ]
+  },
+  {
+    "id": "dome-floor-lamp",
+    "slug": "dome-floor-lamp",
+    "name": "Dome Floor Lamp",
+    "category": "Lighting",
+    "price": 420,
+    "description": "A matte dome shade on a slim stem, photographed against a white wall. The head tilts. The cord leaves the back of the shade.",
+    "details": [
+      "Stem runs to the floor",
+      "Shade tilts on a knuckle",
+      "Matte graphite finish in the photograph",
+      "Takes a standard bulb"
+    ],
+    "materials": "Powder-coated metal shade and stem.",
+    "optionName": "Finish",
+    "images": [
+      "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&fit=crop&w=1400&q=80"
+    ],
+    "variants": [
+      { "id": "graphite", "name": "Graphite", "swatch": "#4A4E52", "inStock": true },
+      { "id": "chalk", "name": "Chalk", "swatch": "#E7E1D6", "inStock": false }
+    ]
+  },
+  {
+    "id": "cone-pendant",
+    "slug": "cone-pendant",
+    "name": "Cone Pendant",
+    "category": "Lighting",
+    "price": 180,
+    "featured": true,
+    "description": "A white cone pendant on a single cord, shown against a teal wall. The shade is open at the bottom and lit from inside.",
+    "details": [
+      "One shade, one cord",
+      "White exterior in the photograph",
+      "Cord and canopy included",
+      "E26 socket"
+    ],
+    "materials": "Spun metal shade, painted white.",
+    "optionName": "Finish",
+    "images": [
+      "https://images.unsplash.com/photo-1513506003901-1e6a229e2d15?auto=format&fit=crop&w=1400&q=80"
+    ],
+    "variants": [
+      { "id": "chalk", "name": "Chalk", "swatch": "#F2F2F0", "inStock": true },
+      { "id": "ink", "name": "Ink", "swatch": "#1C1C1C", "inStock": true }
+    ]
+  },
+  {
+    "id": "oak-swivel",
+    "slug": "oak-swivel",
+    "name": "Oak Swivel Chair",
+    "category": "Seating",
+    "price": 640,
+    "featured": true,
+    "description": "A low upholstered seat on a star base of oak. Shown with the natural oak base and a sand-colored seat. Smoked oak is out of stock.",
+    "details": [
+      "Swivel mechanism under the seat",
+      "Four-point oak base",
+      "Upholstered seat and back in one shell",
+      "Shown with the natural oak base"
+    ],
+    "materials": "Solid oak base, woven upholstery.",
+    "optionName": "Base",
+    "images": [
+      "https://images.unsplash.com/photo-1580480055273-228ff5388ef8?auto=format&fit=crop&w=1400&q=80"
+    ],
+    "variants": [
+      { "id": "natural", "name": "Natural oak", "swatch": "#C4A36A", "inStock": true },
+      { "id": "smoked", "name": "Smoked oak", "swatch": "#6B4F3A", "inStock": false }
+    ]
+  },
+  {
+    "id": "modular-sofa",
+    "slug": "modular-sofa",
+    "name": "Modular Sofa",
+    "category": "Seating",
+    "price": 1460,
+    "description": "A low modular sofa in a clay-colored fabric, with a dark throw left on the seat. The photograph is this piece: thin black legs, a deep seat, a vase of dried grass beside it.",
+    "details": [
+      "Low seat, loose back cushions",
+      "Black metal legs",
+      "Shown in clay",
+      "Modules can sit in a straight line"
+    ],
+    "materials": "Woven upholstery, powder-coated legs.",
+    "optionName": "Fabric",
+    "images": [
+      "https://images.unsplash.com/photo-1578500494198-246f612d3b3d?auto=format&fit=crop&w=1400&q=80"
+    ],
+    "variants": [
+      { "id": "clay", "name": "Clay", "swatch": "#B08968", "inStock": true }
+    ]
+  },
+  {
+    "id": "sand-sectional",
+    "slug": "sand-sectional",
+    "name": "Sand Sectional",
+    "category": "Seating",
+    "price": 1680,
+    "description": "A long sand-colored sectional with a chaise, photographed in a pale living room with a round wood table in front of it.",
+    "details": [
+      "Includes a chaise on one end",
+      "Loose back pillows",
+      "Shown in sand",
+      "The room in the photograph is not included"
+    ],
+    "materials": "Performance weave upholstery.",
+    "optionName": "Fabric",
+    "images": [
+      "https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=1400&q=80"
+    ],
+    "variants": [
+      { "id": "sand", "name": "Sand", "swatch": "#E4D7C5", "inStock": true }
+    ]
+  },
+  {
+    "id": "cotton-pillow",
+    "slug": "cotton-pillow",
+    "name": "Cotton Pillow",
+    "category": "Textiles",
+    "price": 42,
+    "description": "A white sleeping pillow in a plain cotton case, photographed on a white plinth against a yellow wall. One pillow, no sham.",
+    "details": [
+      "Standard sleeping size",
+      "Cotton case in the photograph",
+      "Insert included",
+      "Machine wash the case cold"
+    ],
+    "materials": "Cotton case, fiber fill.",
+    "optionName": "Color",
+    "images": [
+      "https://images.unsplash.com/photo-1584100936595-c0654b55a2e2?auto=format&fit=crop&w=1400&q=80"
+    ],
+    "variants": [
+      { "id": "white", "name": "White", "swatch": "#F7F4EF", "inStock": true }
+    ]
+  },
+  {
+    "id": "white-duvet",
+    "slug": "white-duvet",
+    "name": "White Duvet",
+    "category": "Textiles",
+    "price": 240,
+    "description": "A white duvet on a made bed, with a grey throw folded at the foot. The photograph is a guest room; what you are buying is the white cover.",
+    "details": [
+      "Cut for a queen bed",
+      "Hidden button closure",
+      "Shams are not included",
+      "Shown in white"
+    ],
+    "materials": "Washed cotton percale.",
+    "optionName": "Size",
+    "images": [
+      "https://images.unsplash.com/photo-1631049307264-da0ec9d70304?auto=format&fit=crop&w=1400&q=80"
+    ],
+    "variants": [
+      { "id": "queen", "name": "Queen", "inStock": true },
+      { "id": "king", "name": "King", "priceDelta": 40, "inStock": true }
+    ]
+  },
+  {
+    "id": "stoneware-set",
+    "slug": "stoneware-set",
+    "name": "Stoneware Table Set",
+    "category": "Tableware",
+    "price": 96,
+    "featured": true,
+    "description": "Speckled cups, a two-tone planter, and stacks of plates. The three photographs are the set: cups on a white shelf, plates on a wood rack, and a table laid with bowls.",
+    "details": [
+      "Cups, bowls, and plates in a speckled glaze",
+      "Dishwasher safe",
+      "Microwave safe",
+      "Speckle varies from piece to piece"
+    ],
+    "materials": "High-fire stoneware.",
+    "optionName": "Glaze",
+    "images": [
+      "https://images.unsplash.com/photo-1610701596007-11502861dcfa?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1578749556568-bc2c40e68b61?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1610701596061-2ecf227e85b2?auto=format&fit=crop&w=1400&q=80"
+    ],
+    "variants": [
+      { "id": "speckle", "name": "Speckle", "swatch": "#D7C7B2", "inStock": true },
+      { "id": "white", "name": "White", "swatch": "#F3F1EC", "inStock": true }
+    ]
+  },
+  {
+    "id": "daily-mug",
+    "slug": "daily-mug",
+    "name": "Daily Mug",
+    "category": "Tableware",
+    "price": 28,
+    "description": "A plain white mug with a small handle, photographed on a white table. It holds a cup of coffee, not a bowl of soup.",
+    "details": [
+      "About 12 ounces",
+      "Gloss white glaze",
+      "Dishwasher safe",
+      "Sold individually"
+    ],
+    "materials": "Stoneware.",
+    "optionName": "Glaze",
+    "images": [
+      "https://images.unsplash.com/photo-1514228742587-6b1558fcca3d?auto=format&fit=crop&w=1400&q=80"
+    ],
+    "variants": [
+      { "id": "white", "name": "White", "swatch": "#F7F7F5", "inStock": true }
+    ]
+  },
+  {
+    "id": "flight-jacket",
+    "slug": "flight-jacket",
+    "name": "Flight Jacket",
+    "category": "Apparel",
+    "price": 245,
+    "description": "A clay-colored flight jacket with a zip front, ribbed cuffs, and a pocket on the sleeve. The photograph is this jacket on a hanger.",
+    "details": [
+      "Zip closure",
+      "Ribbed collar, cuffs, and hem",
+      "Sleeve pocket",
+      "Shown in clay"
+    ],
+    "materials": "Nylon shell, ribbed knit trim.",
+    "optionName": "Size",
+    "images": [
+      "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?auto=format&fit=crop&w=1400&q=80"
+    ],
+    "variants": [
+      { "id": "s", "name": "S", "inStock": true },
+      { "id": "m", "name": "M", "inStock": true },
+      { "id": "l", "name": "L", "inStock": true },
+      { "id": "xl", "name": "XL", "inStock": false }
+    ]
+  },
+  {
+    "id": "canvas-tote",
+    "slug": "canvas-tote",
+    "name": "Canvas Tote",
+    "category": "Apparel",
+    "price": 36,
+    "description": "A flat sand-colored tote with two long handles, photographed on a grey ground. It stands when it is set down.",
+    "details": [
+      "Open top",
+      "Two shoulder handles",
+      "Shown in sand",
+      "Wipe clean or wash cold"
+    ],
+    "materials": "Heavy cotton canvas.",
+    "optionName": "Color",
+    "images": [
+      "https://images.unsplash.com/photo-1544816155-12df9643f363?auto=format&fit=crop&w=1400&q=80"
+    ],
+    "variants": [
+      { "id": "sand", "name": "Sand", "swatch": "#C4A882", "inStock": true }
+    ]
+  },
+  {
+    "id": "ribbed-beanie",
+    "slug": "ribbed-beanie",
+    "name": "Ribbed Beanie",
+    "category": "Apparel",
+    "price": 48,
+    "description": "A rust ribbed knit hat with a folded brim. The photograph sets it on a bed next to a grey sweater.",
+    "details": [
+      "One size",
+      "Folded brim",
+      "Shown in rust",
+      "Hand wash cold"
+    ],
+    "materials": "Ribbed wool knit.",
+    "optionName": "Color",
+    "images": [
+      "https://images.unsplash.com/photo-1556905055-8f358a7a47b2?auto=format&fit=crop&w=1400&q=80"
+    ],
+    "variants": [
+      { "id": "rust", "name": "Rust", "swatch": "#A24B32", "inStock": true },
+      { "id": "oat", "name": "Oat", "swatch": "#E4D7C3", "inStock": true }
+    ]
+  }
+]
